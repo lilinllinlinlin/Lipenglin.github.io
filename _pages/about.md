@@ -7,6 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-I'm a third year undergraduate student from , [Sichuan University](https://www.scu.edu.cn/). My research interest includes machine learning and Natural Language Processing.
+I'm a Ph.D. student at [Sichuan University](https://www.scu.edu.cn/). My research interest includes machine learning and Natural Language Processing.
 
 [Email](lipenglin@stu.scu.edu.cn) / [Github](https://github.com/lilinllinlinlin)
